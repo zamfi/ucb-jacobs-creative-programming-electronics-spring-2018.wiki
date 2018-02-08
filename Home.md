@@ -5,4 +5,4 @@ Include a link to your GitHub homepage here. I'll start:
 * [J.D. Zamfirescu](http://github.com/zamfi/ucb-cpe-18sp-hw-solutions)
 * [Victor Wang](http://github.com/vwang1111/)
 * [Jordan Goodman](https://github.com/CJordanGoodman)
-* [Hadar Bar] (https://github.com/hbar4)
+* [Hadar Bar](https://github.com/hbar4)
