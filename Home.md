@@ -7,4 +7,3 @@ Include a link to your GitHub homepage here. I'll start:
 * [Jordan Goodman](https://github.com/CJordanGoodman)
 * [Hadar Bar](https://github.com/hbar4)
 * [Jimmy Xu](https://github.com/kingdish)
-* [Chelsey Campillo] (https://github.com/chelseycampillo)
