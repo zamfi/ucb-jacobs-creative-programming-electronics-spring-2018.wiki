@@ -6,3 +6,4 @@ Include a link to your GitHub homepage here. I'll start:
 * [Victor Wang](http://github.com/vwang1111/)
 * [Jordan Goodman](https://github.com/CJordanGoodman)
 * [Hadar Bar](https://github.com/hbar4)
+* [Jimmy Xu](https://github.com/kingdish)
