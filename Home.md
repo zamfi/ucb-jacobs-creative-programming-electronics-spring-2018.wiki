@@ -8,3 +8,4 @@ Include a link to your GitHub homepage here. I'll start:
 * [Hadar Bar](https://github.com/hbar4)
 * [Jimmy Xu](https://github.com/kingdish)
 * [Chelsey Campillo](https://github.com/chelseycampillo)
+* [Cade Cahalan](https://github.com/cadecahalan)
